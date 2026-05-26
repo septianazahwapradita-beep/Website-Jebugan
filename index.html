@@ -1,0 +1,88 @@
+<!-- HALAMAN HOME --> <!-- Komentar: Penanda bahwa ini adalah halaman utama/home -->
+<!DOCTYPE html> <!-- Mendeklarasikan tipe dokumen HTML5 -->
+<html lang="id"> <!-- Awal dokumen HTML dengan bahasa Indonesia -->
+
+<head> <!-- Bagian head: berisi pengaturan halaman -->
+    <meta charset="UTF-8"> <!-- Mengatur encoding karakter menjadi UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Agar responsive di HP -->
+    <title>Website Desa Jebugan</title> <!-- Judul halaman di tab browser -->
+    <link rel="stylesheet" href="style.css"> <!-- Menghubungkan file CSS eksternal -->
+</head>
+
+<body> <!-- Awal isi/body website -->
+
+<!-- HEADER --> <!-- Penanda bagian header -->
+<header> <!-- Bagian kepala website -->
+    <h1>Website Desa Jebugan</h1> <!-- Judul utama website -->
+    <p>Sistem Informasi Desa</p> <!-- Subjudul/deskripsi website -->
+</header>
+
+<!-- NAVBAR --> <!-- Penanda menu navigasi -->
+<nav> <!-- Container menu navigasi -->
+    <a href="index.html">Home</a> <!-- Link menuju halaman home -->
+    <a href="profil.html">Profil</a> <!-- Link menuju halaman profil -->
+    <a href="galeri.html">Galeri</a> <!-- Link menuju halaman galeri -->
+    <a href="unduhan.html">Unduhan</a> <!-- Link menuju halaman unduhan -->
+</nav>
+
+<!-- HERO SECTION (BACKGROUND + JS ANIMASI) --> <!-- Section hero/banner utama -->
+<section class="hero"> <!-- Bagian hero dengan class hero -->
+
+    <!-- TEMPAT TEKS DARI JS --> <!-- Tempat teks hasil JavaScript -->
+    <div class="hero-overlay"> <!-- Overlay agar teks lebih jelas di atas background -->
+
+        <!-- TEKS UTAMA DARI SCRIPT.JS --> <!-- Judul animasi dari JS -->
+        <h1 id="typing"></h1> <!-- Tempat teks animasi typing -->
+
+        <!-- TEKS TAMBAHAN DARI SCRIPT.JS --> <!-- Subteks animasi dari JS -->
+        <p id="subtyping"></p> <!-- Tempat teks tambahan animasi -->
+
+    </div>
+
+</section>
+
+<!-- FOOTER --> <!-- Penanda footer -->
+<footer class="footer"> <!-- Footer website -->
+
+    <div class="footer-container"> <!-- Container isi footer -->
+
+        <div class="footer-box"> <!-- Box/footer kolom pertama -->
+            <h2>Website Desa Jebugan</h2> <!-- Judul footer -->
+            <p>Website resmi untuk informasi kegiatan, layanan, dan dokumentasi Desa Jebugan.</p> <!-- Deskripsi footer -->
+        </div>
+
+        <div class="footer-box"> <!-- Box/footer kolom kedua -->
+            <h3>Kontak</h3> <!-- Judul kontak -->
+            <p>📞 0272-32753</p> <!-- Nomor telepon -->
+            <p>✉️ desajebugan@gmail.com</p> <!-- Email desa -->
+            <p>📍 Klaten Utara, Klaten</p> <!-- Alamat lokasi -->
+        </div>
+
+        <div class="footer-box map"> <!-- Box/footer kolom ketiga + class map -->
+            <h3>Lokasi Desa</h3> <!-- Judul lokasi -->
+
+            <!-- MAP GOOGLE --> <!-- Embed Google Maps -->
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.9518179812844!2d110.5992687!3d-7.688320199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a43eb95555555%3A0xf229d75f09731c7a!2sKantor%20Desa%20Jebugan!5e0!3m2!1sid!2sid!4v1779686008525!5m2!1sid!2sid" <!-- URL embed Google Maps -->
+                width="100%" <!-- Lebar iframe penuh -->
+                height="200" <!-- Tinggi iframe 200px -->
+                style="border:0;" <!-- Menghilangkan border -->
+                loading="lazy"> <!-- Load map lebih ringan -->
+            </iframe>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM --> <!-- Bagian paling bawah footer -->
+    <div class="footer-bottom"> <!-- Container copyright -->
+        <p>© 2026 Desa Jebugan • Pelayanan untuk masyarakat</p> <!-- Teks copyright -->
+    </div>
+
+</footer>
+
+<!-- SCRIPT JS UNTUK ANIMASI --> <!-- Menghubungkan JavaScript -->
+<script src="script.js"></script> <!-- File JS eksternal -->
+
+</body> <!-- Penutup body -->
+</html> <!-- Penutup dokumen HTML -->
